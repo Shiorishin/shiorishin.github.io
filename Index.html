@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html>
+<head>
+       <title>SDIHS</title>
+    <link rel="icon"href="MyWife.jpeg"          
+    type="image/x-icon">
+
+
+
+    <style>
+        body {
+            margin: 0;
+            background: linear-gradient(135deg, #E9E5FA, #DCEBFA, #F8E9F1);
+            font-family: Georgia, serif;
+        }
+
+        /* HEADER */
+        header {
+            background: linear-gradient(120deg, #192747, #344B78, #687DAE);
+            color: white;
+            text-align: center;
+            padding: 30px 20px;
+            box-shadow: 0 4px 12px rgba(35, 43, 75, 0.2);
+        }
+
+        header h1 {
+            font-size: 28px;
+            margin: 0 0 12px;
+            letter-spacing: 2px;
+        }
+
+        header p {
+            font-size: 14px;
+            font-weight: bold;
+            margin: 7px;
+            color: #E3E7FF;
+        }
+
+        /* NAVIGATION */
+        nav {
+            background: #E5E8FA;
+            box-shadow: 0 3px 10px rgba(57, 69, 110, 0.12);
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            margin: 0;
+            padding: 0;
+        }
+
+        nav li {
+            position: relative;
+        }
+
+        nav a {
+            display: block;
+            color: #273858;
+            text-decoration: none;
+            padding: 15px 20px;
+            font-size: 14px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            background: #AABCE8;
+            color: #192747;
+        }
+
+        /* DROPDOWN */
+        .dropdown-content {
+            display: none;
+            position: absolute;
+            background: #F5F4FF;
+            min-width: 160px;
+            z-index: 10;
+            box-shadow: 0 5px 15px rgba(45, 55, 90, 0.2);
+            border: 1px solid #D8DDF5;
+        }
+
+        .dropdown-content a {
+            color: #273858;
+            padding: 12px;
+            transition: 0.2s;
+        }
+
+        .dropdown-content a:hover {
+            background: #C7D2F3;
+            color: #192747;
+        }
+
+        .dropdown:hover .dropdown-content {
+            display: block;
+        }
+
+        /* MAIN CONTAINER */
+        .container {
+            display: flex;
+            min-height: 160px;
+            padding: 20px;
+            gap: 18px;
+        }
+
+        /* SIDEBAR */
+        aside {
+            width: 110px;
+            padding: 12px;
+            background: rgba(226, 229, 250, 0.9);
+            border: 1px solid #C7D0ED;
+            border-radius: 12px;
+            flex-shrink: 0;
+            box-shadow: 0 4px 12px rgba(58, 69, 110, 0.1);
+        }
+
+        aside a {
+            display: block;
+            color: #34466D;
+            text-decoration: none;
+            padding: 10px 5px;
+            font-size: 14px;
+            font-weight: bold;
+            cursor: pointer;
+            border-radius: 6px;
+            transition: 0.3s;
+        }
+
+        aside a:hover {
+            background: #AABCE8;
+            color: #192747;
+            padding-left: 10px;
+        }
+
+        /* MAIN CONTENT */
+        main {
+            flex: 1;
+            padding: 20px;
+            background: rgba(255, 255, 255, 0.88);
+            color: #50566B;
+            font-size: 14px;
+            border: 1px solid #E0E3F5;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(58, 69, 110, 0.1);
+        }
+
+        main h2 {
+            color: #344B78;
+            font-size: 22px;
+            border-bottom: 2px solid #D7DDF5;
+            padding-bottom: 10px;
+        }
+
+        main p {
+            line-height: 1.7;
+        }
+
+        /* FOOTER */
+        footer {
+            background: linear-gradient(120deg, #192747, #344B78);
+            color: #E7E9FF;
+            text-align: center;
+            padding: 15px;
+            margin: 10px 8px 0;
+            font-size: 13px;
+            font-weight: bold;
+            border-radius: 8px 8px 0 0;
+        }
+
+        /* MOBILE RESPONSIVE */
+        @media (max-width: 600px) {
+
+            nav ul {
+                flex-wrap: wrap;
+            }
+
+            nav a {
+                padding: 12px 10px;
+            }
+
+            .container {
+                flex-direction: row;
+                gap: 10px;
+                padding: 10px;
+            }
+
+            aside {
+                width: 90px;
+            }
+
+            main {
+                padding: 12px;
+            }
+
+            header h1 {
+                font-size: 20px;
+            }
+
+            header p {
+                font-size: 12px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <h1>SDIIHS</h1>
+
+        <p>Santa Domingo Integrated High School</p>
+
+        <p>Brgy. Santa Domingo, Santa Rosa City, Laguna</p>
+    </header>
+
+    <!-- NAVIGATION BAR -->
+    <nav>
+        <ul>
+
+            <li>
+                <a href="Portfolio.html">Home</a>
+            </li>
+
+            <li class="dropdown">
+                <a href="#">Term 1</a>
+
+                <div class="dropdown-content">
+                    <a href="#">Coming Soon...</a>
+                </div>
+            </li>
+
+            <li class="dropdown">
+                <a href="#">Term 2</a>
+
+                <div class="dropdown-content">
+
+                    <a href="Activity.html">Activity 1</a>
+
+                    <a href="Activity.html">Activity 2</a>
+
+                    <a href="Activity.html">Activity 3</a>
+
+                    <a href="Activity.html">Activity 4</a>
+
+                    <a href="Activity.html">Activity 5</a>
+
+                    <a href="Activity.html">Activity 6</a>
+
+                    <a href="Activity.html">Activity 7</a>
+
+                    <a href="Activity.html">Activity 8</a>
+
+                    <a href="Activity.html">Activity 9</a>
+
+                    <a href="Activity.html">Activity 10</a>
+
+                    <a href="Activity">Activity 11</a>
+
+                    <a href="Haaikyuu.html">Activity 12</a>
+
+                </div>
+            </li>
+
+            <li class="dropdown">
+                <a href="#">Term 3</a>
+
+                <div class="dropdown-content">
+                    <a href="#">Coming Soon...</a>
+                </div>
+            </li>
+
+            <li>
+                <a href="#">About</a>
+            </li>
+
+        </ul>
+    </nav>
+
+    <!-- MAIN CONTAINER -->
+    <div class="container">
+
+        <!-- SIDEBAR -->
+        <aside>
+
+            <a onclick="loadContent('mission')">Mission</a>
+
+            <a onclick="loadContent('vision')">Vision</a>
+
+            <a onclick="loadContent('core')">Core Values</a>
+
+            <a onclick="loadContent('philo')">Philosophy</a>
+
+        </aside>
+
+        <!-- MAIN CONTENT -->
+        <main id="content">
+
+            <h2>Welcome SDIIHS!</h2>
+
+            <p>
+                 Santa Rosa is a place to explore,
+                learn and discover!
+            </p>
+
+            <p>Select for related subjects.</p>
+
+            <p>"10 - Pulag"</p>
+
+        </main>
+
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>
+            &copy; Shin
+        </p>
+    </footer>
+
+    <!-- JAVASCRIPT -->
+    <script>
+
+        function loadContent(page) {
+
+            let content = document.getElementById("content");
+
+            if (page === "mission") {
+
+                content.innerHTML = `
+                    <h2>Our Mission</h2>
+                    <p>
+                        To protect and promote the right of every Filipino
+                        to quality, equitable, culture-based, and complete
+                        basic education where students learn in a child-friendly,
+                        gender-sensitive, safe, and motivating environment.
+                    </p>
+                `;
+
+            }
+
+            else if (page === "vision") {
+
+                content.innerHTML = `
+                    <h2>Our Vision</h2>
+                    <p>
+                        We dream of Filipinos who passionately love their
+                        country and whose values and competencies enable
+                        them to realize their full potential and contribute
+                        meaningfully to building the nation.
+                    </p>
+                `;
+
+            }
+
+            else if (page === "core") {
+
+                content.innerHTML = `
+                    <h2>Core Values</h2>
+                    <p>Maka-Diyos</p>
+                    <p>Maka-tao</p>
+                    <p>Makakalikasan</p>
+                    <p>Makabansa</p>
+                `;
+
+            }
+
+            else if (page === "philo") {
+
+                content.innerHTML = `
+                    <h2>Our Philosophy</h2>
+                    <p>
+                        The Department of Education continuously
+                        improves itself to better serve its stakeholders.
+                    </p>
+                `;
+
+            }
+
+        }
+
+    </script>
+
+</body>
+</html>
